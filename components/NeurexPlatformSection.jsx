@@ -110,6 +110,7 @@ const SISTER_BRANDS = [
     highlights: ["Pre-recorded Masterclasses", "Self-Paced Learning", "Affordable Access"],
     link: "/ecosystem#skillgrow",
     externalLabel: "Start Learning",
+    linkDisabled: true,
     accent: "#FF7A00",
     glowColor: "rgba(255, 122, 0, 0.25)",
     artImage: "/images/brands/skillgrow-art.jpg",
@@ -368,19 +369,29 @@ export default function NeurexPlatformSection() {
 
                         {/* Action Link Row & Interactive Nav Dots */}
                         <div className="flex items-center justify-between gap-3 pt-3 border-t border-white/15 mt-1">
-                          <Link
-                            href={activeBrand.link}
-                            target={activeBrand.link.startsWith("http") ? "_blank" : "_self"}
-                            rel={activeBrand.link.startsWith("http") ? "noopener noreferrer" : undefined}
-                            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full font-medium text-xs sm:text-sm transition-all duration-300 shadow-md group/btn"
-                            style={{
-                              backgroundColor: activeBrand.accent,
-                              color: "#ffffff",
-                            }}
-                          >
-                            <span>{activeBrand.externalLabel}</span>
-                            <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
-                          </Link>
+                          {activeBrand.linkDisabled ? (
+                            <button
+                              type="button"
+                              disabled
+                              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full font-medium text-xs sm:text-sm bg-white/15 text-white/60 border border-white/15 cursor-not-allowed"
+                            >
+                              {activeBrand.externalLabel}
+                            </button>
+                          ) : (
+                            <Link
+                              href={activeBrand.link}
+                              target={activeBrand.link.startsWith("http") ? "_blank" : "_self"}
+                              rel={activeBrand.link.startsWith("http") ? "noopener noreferrer" : undefined}
+                              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full font-medium text-xs sm:text-sm transition-all duration-300 shadow-md group/btn"
+                              style={{
+                                backgroundColor: activeBrand.accent,
+                                color: "#ffffff",
+                              }}
+                            >
+                              <span>{activeBrand.externalLabel}</span>
+                              <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
+                            </Link>
+                          )}
 
                           {/* Brand Switcher Dots: 01..06 */}
                           <div className="flex items-center gap-1.5 bg-black/40 backdrop-blur-md px-2.5 py-1.5 rounded-full border border-white/10">
