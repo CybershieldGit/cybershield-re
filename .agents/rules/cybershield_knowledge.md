@@ -19,7 +19,7 @@ CyberShield provides business & enterprise services across:
 CyberShield operates 6 dedicated sister brands:
 1. **PhonoTell** (`phonotel.com`): Enterprise Voice AI & Telephony (carrier-grade autonomous voice AI agents, intelligent IVR, customer call intelligence).
 2. **Converro** (`converro.io`): Enterprise Workflow CRM (SOC 2 Type II certified pipeline management, relationship intelligence, and workflow automation).
-3. **SenderBot** (`senderbot.io`): WhatsApp API & Conversational Ops (official Meta WhatsApp Business API platform for conversational sales, support routing, and broadcast workflows).
+3. **PhonoVoice** (`phonovoice.phonotel.com`): AI Calling Agent (makes and answers business phone calls).
 4. **Adlyngo** (`adlyngo.com`): Growth & Performance Media Agency (creator UGC advertising, performance paid media, and full-funnel content marketing).
 5. **IDS (Institute of Digital Studies)** (`idigitalstudies.com`): Premier Live EdTech (live online and offline cohort upskilling in Data Science, AI, Web Development, and Digital Marketing).
 6. **SkillGrow**: Accessible on-demand EdTech (self-paced pre-recorded masterclasses for aspiring tech professionals).

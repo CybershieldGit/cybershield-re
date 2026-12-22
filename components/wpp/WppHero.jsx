@@ -176,30 +176,19 @@ const SISTER_BRAND_CARDS = [
     ),
   },
   {
-    id: "senderbot",
-    name: "Senderbot",
-    headline: "WhatsApp Business Automation",
-    description: "Automate conversations and workflows on WhatsApp.",
-    link: "https://senderbot.io",
-    artImage: "/images/brands/senderbot-art.jpg",
-    accent: "#25D366",
-    ctaTextClass: "text-gray-900 group-hover:text-[#25D366]",
-    ctaCircleClass: "border border-gray-200 text-gray-700 bg-white group-hover:border-[#25D366] group-hover:bg-[#25D366] group-hover:text-white",
+    id: "phonovoice",
+    name: "PhonoVoice",
+    headline: "AI Calling Agent",
+    description: "An AI calling agent that makes and answers your business calls.",
+    link: "https://phonovoice.phonotel.com/",
+    artImage: "/images/brands/phonotell-art.jpg",
+    accent: "#6A2BD6",
+    ctaTextClass: "text-gray-900 group-hover:text-[#6A2BD6]",
+    ctaCircleClass: "border border-gray-200 text-gray-700 bg-white group-hover:border-[#6A2BD6] group-hover:bg-[#6A2BD6] group-hover:text-white",
     renderLogo: () => (
-      <svg viewBox="0 0 36 36" className="w-6 h-6 sm:w-7 sm:h-7 shrink-0" fill="none">
-        <path
-          d="M26 8H15C11 8 8 11 8 15C8 19 11 21 15 22L21 23.5C25 24.5 28 26.5 28 30.5C28 34.5 25 37 21 37H10"
-          stroke="url(#hero-senderbot-grad)"
-          strokeWidth="5"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        />
-        <defs>
-          <linearGradient id="hero-senderbot-grad" x1="8" y1="8" x2="28" y2="37" gradientUnits="userSpaceOnUse">
-            <stop stopColor="#00E676" />
-            <stop offset="1" stopColor="#00C853" />
-          </linearGradient>
-        </defs>
+      <svg viewBox="0 0 691 691" className="w-6 h-6 sm:w-7 sm:h-7 shrink-0" fill="none">
+        <path d="M290.098 685.152C287.934 692.761 278.216 692.907 245.615 685.81C137.47 662.141 48.4314 581.807 12.9333 475.718C-11.55 402.611 3.57393 322.376 18.5807 248.907C31.1703 187.163 57.2021 75.903 80.0064 0L373.122 0.585325C373.122 0.585325 349.693 123.348 339.307 135.08C334.32 140.714 327.613 146.476 272.642 146.586C267.618 146.586 262.924 146.586 258.523 146.586C228.196 146.476 211.914 146.439 201.536 154.231C188.004 164.438 184.63 188.107 173.372 242.651C153.679 338.058 151.405 357.556 156.393 387.92C167.321 454.902 217.011 510.544 286.944 534.176C317.528 544.529 318.371 548.7 304.033 619.157C297.395 651.935 291.124 681.64 290.098 685.152Z" fill="#0B1245" />
+        <path d="M333.088 481.574C331.523 488.32 328.757 489.742 317.585 489.596C281.922 489.086 239.162 459.332 220.166 421.775C203.499 388.813 203.754 361.793 221.549 277.309C229.446 239.642 241.19 210.399 243.664 207.445C247.267 203.07 256.448 198.075 305.358 198.075C358.161 198.038 367.295 197.163 377.085 191.183C391.896 182.14 402.323 173.863 417.571 94.5928C432.819 15.3223 436.875 1.13817 436.875 1.13817C529.571 0.257128 628.54 3.04905 673.818 94.5928C718.87 185.787 671.889 297.218 573.015 333.571C553.8 340.645 541.645 341.739 460.893 343.635L370.28 345.75L363.547 354.866C359.544 360.298 352.448 386.041 345.934 418.676C339.929 448.758 334.179 477.053 333.088 481.574Z" fill="#6A2BD6" />
       </svg>
     ),
   },
@@ -424,7 +413,7 @@ export default function WppHero() {
 
           {/* Narrative Lead */}
           <p className="mt-6 sm:mt-8 max-w-2xl text-base sm:text-lg md:text-xl text-[#0A1333]/85 font-normal leading-relaxed">
-            An enterprise AI & custom software powerhouse. We engineer mission-critical systems for enterprises while commanding an operating collective of 6 specialized brands across Conversational Voice AI, Enterprise CRM, WhatsApp APIs, Performance UGC Media, and Tech Academies.
+            An enterprise AI & custom software powerhouse. We engineer mission-critical systems for enterprises while commanding an operating collective of 6 specialized brands across Conversational Voice AI, Enterprise CRM, AI Calling Agents, Performance UGC Media, and Tech Academies.
           </p>
 
           {/* 10% CTA Actions (#1CA3BB) */}
@@ -503,7 +492,7 @@ export default function WppHero() {
                 <span className="font-normal italic text-white/90">One unified architecture.</span>
               </h2>
               <p className="hidden sm:block text-xs sm:text-sm lg:text-base text-white/85 max-w-2xl leading-relaxed">
-                CyberShield serves as the enterprise parent company, powering a distributed network of standalone leaders in Conversational AI, Workflow CRM, WhatsApp APIs, Performance Media, and Technical Education.
+                CyberShield serves as the enterprise parent company, powering a distributed network of standalone leaders in Conversational AI, Workflow CRM, AI Calling Agents, Performance Media, and Technical Education.
               </p>
             </div>
 

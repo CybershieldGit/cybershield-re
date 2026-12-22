@@ -45,7 +45,7 @@ export default function EcosystemPage() {
             "ADLYNGO MEDIA INFRA",
             "INSTITUTE OF DIGITAL STUDIES",
             "SKILLGROW LEARNING GRAPH",
-            "SENDERBOT MESSAGING API",
+            "PHONOVOICE AI CALLING AGENT",
             "PHONOTEL VOICE INFRA",
             "FUTURE AI VENTURES",
           ]}

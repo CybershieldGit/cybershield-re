@@ -185,7 +185,7 @@ export const BLOG_POSTS = [
       "Companies that respond to inbound inquiries within 5 minutes are 21 times more likely to qualify the lead than those waiting 30 minutes.",
       "Dead time between discovery calls and proposal delivery degrades deal win probability by 18% per week of delay.",
       "Standardized, modular contract agreements prevent protracted redlining battles with corporate legal departments.",
-      "Automated WhatsApp and conversational channels (like SenderBot) maintain instant touchpoints when email threads go cold.",
+      "AI calling agents (like PhonoVoice) keep conversations moving with a timely phone call when email threads go cold.",
     ],
     tableOfContents: [
       { id: "the-cost-of-friction", title: "1. The Compounding Cost of Pipeline Friction" },
@@ -208,7 +208,7 @@ export const BLOG_POSTS = [
         heading: "2. The Golden Window of Response Velocity",
         paragraphs: [
           "When a decision-maker submits a contact request, their interest is at its absolute peak. Allowing inquiries to sit in a shared inbox for hours or days invites competitors into the dialogue.",
-          "Integrating conversational AI agents—such as PhonoTell voice agents or SenderBot automated messaging—enables immediate qualification and calendar booking while the buyer is still engaged.",
+          "Integrating conversational AI agents—such as PhonoTell voice agents or the PhonoVoice AI calling agent—enables immediate qualification and calendar booking while the buyer is still engaged.",
         ],
       },
       {
@@ -397,14 +397,14 @@ export const BLOG_POSTS = [
     },
     keyTakeaways: [
       "Autonomous AI voice agents (PhonoTell) handle Tier-1 qualification calls with zero wait times.",
-      "Automated WhatsApp workflows (SenderBot) recover up to 34% of stalled prospect threads.",
+      "AI calling agents (PhonoVoice) re-engage stalled prospects with timely follow-up calls.",
       "Predictive CRM scoring prioritizes accounts showing genuine intent signals over vanity metrics.",
       "Automated summary generation saves sales reps an average of 6 hours per week in documentation overhead.",
     ],
     tableOfContents: [
       { id: "ai-in-modern-sales", title: "1. The AI Revolution in Pipeline Operations" },
       { id: "conversational-telephony", title: "2. Voice AI & Instant Qualification" },
-      { id: "automated-messaging-cadences", title: "3. Automated Messaging Cadences" },
+      { id: "automated-calling-cadences", title: "3. Automated Calling Cadences" },
       { id: "the-future-of-enterprise-selling", title: "4. The Future of Enterprise Selling" },
     ],
     sections: [
@@ -424,10 +424,10 @@ export const BLOG_POSTS = [
         ],
       },
       {
-        id: "automated-messaging-cadences",
-        heading: "3. Automated Messaging Cadences",
+        id: "automated-calling-cadences",
+        heading: "3. Automated Calling Cadences",
         paragraphs: [
-          "Integrating direct messaging channels via SenderBot ensures critical updates, proposal links, and contract notifications land in the channels buyers actually monitor daily.",
+          "Adding automated follow-up calls through PhonoVoice helps critical updates, proposal reminders, and contract next steps reach buyers directly instead of waiting in a crowded inbox.",
         ],
       },
       {
@@ -678,7 +678,7 @@ export const BLOG_POSTS = [
     },
     keyTakeaways: [
       "Trigger-based nurture campaigns tied to actual platform logins perform 5x better than time-based drip emails.",
-      "Multi-channel sequences incorporating WhatsApp (SenderBot) and SMS increase response rates by 48%.",
+      "Multi-channel sequences that combine email and SMS with AI follow-up calls (PhonoVoice) give prospects more ways to respond.",
       "Every automated touchpoint must deliver standalone educational value, not just request a status update.",
       "Clear unsubscribe and frequency management controls protect your sender domain reputation.",
     ],

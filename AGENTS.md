@@ -15,7 +15,7 @@
 ## 6 Sister Brands
 1. **PhonoTell** (`phonotel.com`): Enterprise Voice AI & Telephony
 2. **Converro** (`converro.io`): Enterprise Workflow CRM
-3. **SenderBot** (`senderbot.io`): WhatsApp API & Conversational Ops
+3. **PhonoVoice** (`phonovoice.phonotel.com`): AI Calling Agent
 4. **Adlyngo** (`adlyngo.com`): Growth & Performance Media Agency
 5. **IDS (Institute of Digital Studies)** (`idigitalstudies.com`): Premier Live Cohort EdTech
 6. **SkillGrow**: Accessible On-Demand EdTech

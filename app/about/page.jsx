@@ -189,7 +189,7 @@ export default function AboutPage() {
     {
       question: "What are CyberShield's 6 sister brands?",
       answer:
-        "CyberShield operates 6 dedicated brands: PhonoTell (Enterprise Voice AI & Telephony), Converro (Enterprise Workflow CRM), SenderBot (WhatsApp API & Conversational Ops), Adlyngo (Growth & Performance Media Agency), IDS (Institute of Digital Studies - Premier Live Cohort EdTech), and SkillGrow (Accessible On-Demand EdTech).",
+        "CyberShield operates 6 dedicated brands: PhonoTell (Enterprise Voice AI & Telephony), Converro (Enterprise Workflow CRM), PhonoVoice (AI Calling Agent), Adlyngo (Growth & Performance Media Agency), IDS (Institute of Digital Studies - Premier Live Cohort EdTech), and SkillGrow (Accessible On-Demand EdTech).",
     },
     {
       question: "Does CyberShield outsource any software or AI development?",

@@ -143,7 +143,7 @@ export default function HeroReimagined() {
               "02 ADLYNGO",
               "03 INST. DIGITAL STUDIES",
               "04 SKILLGROW",
-              "05 SENDERBOT",
+              "05 PHONOVOICE",
               "06 PHONOTEL",
               "07 FUTURE AI VENTURES",
               "120+ ENGINEERS",

@@ -9,7 +9,6 @@ import {
   CheckCircle2,
   Cpu,
   Radio,
-  Send,
   Sparkles,
   Terminal,
   Zap,
@@ -33,8 +32,8 @@ export default function VentureInteractiveDemo() {
     { id: "BID-893", cpm: "$2.90", latency: "8.1ms", status: "PASSED", geo: "AP-SOUTH" },
   ]);
 
-  // SenderBot state
-  const [dispatchStatus, setDispatchStatus] = useState("idle");
+  // PhonoVoice state
+  const [callStatus, setCallStatus] = useState("idle");
 
   // PhonoTel state
   const [audioActive, setAudioActive] = useState(true);
@@ -67,11 +66,11 @@ export default function VentureInteractiveDemo() {
     }, 700);
   };
 
-  const runSenderBotTest = () => {
-    setDispatchStatus("dispatching");
+  const runPhonoVoiceTest = () => {
+    setCallStatus("calling");
     setTimeout(() => {
-      setDispatchStatus("delivered");
-      setTimeout(() => setDispatchStatus("idle"), 4000);
+      setCallStatus("completed");
+      setTimeout(() => setCallStatus("idle"), 4000);
     }, 900);
   };
 
@@ -245,10 +244,10 @@ export default function VentureInteractiveDemo() {
             </motion.div>
           )}
 
-          {/* 3. SENDERBOT SIMULATION */}
-          {activeTab === "senderbot" && (
+          {/* 3. PHONOVOICE SIMULATION */}
+          {activeTab === "phonovoice" && (
             <motion.div
-              key="senderbot"
+              key="phonovoice"
               initial={{ opacity: 0, y: 8 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -8 }}
@@ -258,31 +257,31 @@ export default function VentureInteractiveDemo() {
               <div className="flex items-center justify-between pb-4 border-b border-border-subtle/50">
                 <div>
                   <span className="mono-badge bg-surface-warm text-forest border-border-subtle text-[10px]">
-                    MESSAGING INFRASTRUCTURE API
+                    AI CALLING AGENT
                   </span>
                   <h4 className="font-display font-semibold text-xl text-forest mt-1">
-                    99.999% SLA High-Deliverability Dispatcher
+                    PhonoVoice Call Simulation
                   </h4>
                 </div>
                 <button
-                  onClick={runSenderBotTest}
-                  disabled={dispatchStatus === "dispatching"}
+                  onClick={runPhonoVoiceTest}
+                  disabled={callStatus === "calling"}
                   className="btn-primary !py-2 !px-4 !text-xs"
                 >
-                  <Send className="w-3.5 h-3.5" />
-                  <span>Test API Payload</span>
+                  <PhoneCall className="w-3.5 h-3.5" />
+                  <span>Simulate Call</span>
                 </button>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {/* Code payload mock */}
                 <div className="bg-forest-dark text-white p-4 rounded-xl font-mono text-xs space-y-1 overflow-x-auto border border-white/10">
-                  <div className="text-sage-light">// POST https://api.senderbot.io/v1/dispatch</div>
+                  <div className="text-sage-light">// Sample call request</div>
                   <div>&#123;</div>
-                  <div className="pl-4">&quot;channel&quot;: &quot;enterprise_sms_fallback&quot;,</div>
+                  <div className="pl-4">&quot;type&quot;: &quot;outbound_call&quot;,</div>
                   <div className="pl-4">&quot;recipient&quot;: &quot;+91 98801 XXXXX&quot;,</div>
-                  <div className="pl-4">&quot;priority&quot;: &quot;transactional_p0&quot;,</div>
-                  <div className="pl-4">&quot;audit_signature&quot;: &quot;sha256:7f8a9e...&quot;</div>
+                  <div className="pl-4">&quot;purpose&quot;: &quot;lead_follow_up&quot;,</div>
+                  <div className="pl-4">&quot;human_handoff&quot;: true</div>
                   <div>&#125;</div>
                 </div>
 
@@ -290,34 +289,34 @@ export default function VentureInteractiveDemo() {
                 <div className="bg-surface-warm p-4 rounded-xl border border-border-subtle flex flex-col justify-between">
                   <div className="space-y-2">
                     <span className="text-[11px] font-mono text-text-muted uppercase block">
-                      Dispatch Pipeline Status
+                      Call Status
                     </span>
-                    {dispatchStatus === "idle" && (
+                    {callStatus === "idle" && (
                       <p className="text-xs text-text-body">
-                        Ready for instant sub-80ms enterprise routing across multi-carrier backbones.
+                        Ready to place a simulated call.
                       </p>
                     )}
-                    {dispatchStatus === "dispatching" && (
+                    {callStatus === "calling" && (
                       <div className="flex items-center gap-2 text-forest font-mono text-xs">
                         <Activity className="w-4 h-4 animate-spin text-forest" />
-                        <span>Routing through low-latency carrier gateway...</span>
+                        <span>Calling...</span>
                       </div>
                     )}
-                    {dispatchStatus === "delivered" && (
+                    {callStatus === "completed" && (
                       <div className="space-y-1.5">
                         <div className="flex items-center gap-1.5 text-forest font-semibold text-xs">
                           <CheckCircle2 className="w-4 h-4 text-forest" />
-                          <span>Delivered (HTTP 201 Created — 48ms)</span>
+                          <span>Call completed</span>
                         </div>
                         <p className="text-[11px] text-text-body font-mono">
-                          Trace ID: trc_99812_delivered_carrier_ack
+                          Outcome: follow-up booked (sample)
                         </p>
                       </div>
                     )}
                   </div>
                   <div className="pt-3 border-t border-border-subtle/50 text-[11px] font-mono text-text-muted flex justify-between">
-                    <span>SLA: 99.999% Guaranteed</span>
-                    <span>Multi-Region Routing</span>
+                    <span>Outbound &amp; inbound</span>
+                    <span>Human handoff</span>
                   </div>
                 </div>
               </div>

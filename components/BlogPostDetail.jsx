@@ -355,7 +355,7 @@ export default function BlogPostDetail({ post, relatedPosts = [] }) {
                   CyberShield Ecosystem
                 </h3>
                 <p className="text-xs text-[#4A4D5A] leading-relaxed">
-                  Powering enterprise operations through PhonoTell (Voice AI), Converro (Workflow CRM), SenderBot (WhatsApp Ops), and Adlyngo (Growth Media).
+                  Powering enterprise operations through PhonoTell (Voice AI), Converro (Workflow CRM), PhonoVoice (AI Calling Agent), and Adlyngo (Growth Media).
                 </p>
                 <Link
                   href="/ecosystem"

@@ -147,7 +147,7 @@ export default function Footer() {
                 <div className="flex flex-col space-y-4 mt-5 text-base text-[#4A4D5A]">
                   <a href="https://www.phonotel.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#000416] transition-colors">PhonoTell (Voice AI)</a>
                   <a href="https://www.converro.io" target="_blank" rel="noopener noreferrer" className="hover:text-[#000416] transition-colors">Converro (Enterprise CRM)</a>
-                  <a href="https://senderbot.io" target="_blank" rel="noopener noreferrer" className="hover:text-[#000416] transition-colors">SenderBot (WhatsApp API)</a>
+                  <a href="https://phonovoice.phonotel.com/" target="_blank" rel="noopener noreferrer" className="hover:text-[#000416] transition-colors">PhonoVoice (AI Calling Agent)</a>
                   <a href="https://www.adlyngo.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#000416] transition-colors">Adlyngo (Growth Media)</a>
                   <a href="https://idigitalstudies.com/" target="_blank" rel="noopener noreferrer" className="hover:text-[#000416] transition-colors">IDS (Premier EdTech)</a>
                   <Link href="/" className="hover:text-[#000416] transition-colors">SkillGrow (On-Demand Tech)</Link>
