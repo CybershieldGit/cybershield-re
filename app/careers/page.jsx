@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { useModal } from "@/context/ModalContext";
+import { getRoleBySlug } from "@/data/careerData";
 
 // Exact SVG Stroke Icons for Perks & Benefits from Neurex
 const PERK_ICONS = {
@@ -56,6 +57,14 @@ export default function CareersPage() {
       description: "Team bonding through events and family gatherings"
     }
   ];
+
+  const marketingRoles = [
+    "marketing-manager",
+    "digital-marketing-faculty",
+    "video-editor",
+    "content-creator",
+    "sales-executive"
+  ].map(getRoleBySlug);
 
   const engineeringRoles = [
     {
@@ -392,7 +401,66 @@ export default function CareersPage() {
 
           <div className="flex flex-col gap-16 sm:gap-20">
             
-            {/* Category 1: Sales */}
+            {/* Category 1: Marketing, Creative & Sales */}
+            <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-14">
+              
+              {/* Left Image Showcase Card */}
+              <div className="w-full lg:w-[380px] shrink-0 h-[340px] sm:h-[400px] relative rounded-[32px] overflow-hidden shadow-sm border border-black/[0.04]" style={{ position: 'relative' }}>
+                <Image
+                  src="/images/about/hero-team-01.avif"
+                  alt="Colleagues working together on laptops"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 380px"
+                  className="object-cover hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+
+              {/* Right Role Listings */}
+              <div className="w-full flex-1 flex flex-col">
+                <div className="mb-6">
+                  <span className="inline-block px-3.5 py-1 text-[12px] font-mono font-bold uppercase tracking-wider rounded-full bg-[#f0f0f0] text-[#000416]">
+                    MARKETING, CREATIVE &amp; SALES
+                  </span>
+                </div>
+
+                <div className="flex flex-col divide-y divide-black/[0.08] border-y border-black/[0.08]">
+                  {marketingRoles.map((role, idx) => (
+                    <div
+                      key={idx}
+                      className="py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 group"
+                    >
+                      <div className="flex flex-col gap-1.5">
+                        <Link
+                          href={`/careers/${role.slug}`}
+                          className="body-medium-01 text-[18px] text-[#000416] group-hover:text-[#1CA3BB] transition-colors"
+                        >
+                          {role.title}
+                        </Link>
+                        <div className="flex items-center gap-3 text-[14px] text-[#4A4D5A]">
+                          <span className="pr-3 border-r border-black/15">{role.location}</span>
+                          <span>{role.type}</span>
+                        </div>
+                      </div>
+
+                      <div className="btn-wrap self-start sm:self-auto">
+                        <Link
+                          href={`/careers/${role.slug}`}
+                          className="btn-01-link bg-[#1CA3BB] hover:bg-[#168ea3] text-white px-6 py-2.5 rounded-full font-medium text-[14px] inline-flex items-center justify-center transition-all duration-200 shadow-sm"
+                        >
+                          <span className="btn-text-wrap">
+                            <span className="btn-text _01">Apply Now</span>
+                            <span className="btn-text _02">Apply Now</span>
+                          </span>
+                        </Link>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+            </div>
+
+            {/* Category 2: Engineering & Systems */}
             <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-14">
               
               {/* Left Image Showcase Card */}
@@ -451,7 +519,7 @@ export default function CareersPage() {
 
             </div>
 
-            {/* Category 2: Growth, Media & Solutions */}
+            {/* Category 3: Growth, Media & Solutions */}
             <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-14">
               
               {/* Left Image Showcase Card */}

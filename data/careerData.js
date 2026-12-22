@@ -1,5 +1,165 @@
 export const CAREER_ROLES = [
   {
+    slug: "marketing-manager",
+    title: "Marketing Manager",
+    category: "Marketing",
+    location: "Greater Noida West (HQ) / Hybrid",
+    type: "Full time",
+    whyJoin: "CyberShield runs six brands across voice AI, CRM, education and growth media, and each one needs a clear story and a steady flow of leads. As Marketing Manager you will set the direction for all of them, with in-house design, video, content and paid media people to work with.",
+    description: "We are looking for a Marketing Manager to plan and run marketing for CyberShield and its sister brands. You will own the marketing calendar, campaigns and budget, guide the creative and content team, and work closely with sales so that marketing turns into real enquiries.",
+    responsibilities: [
+      "Build the quarterly marketing plan and monthly campaign calendar for CyberShield and its sister brands.",
+      "Plan and run campaigns across social media, search, email, WhatsApp and events.",
+      "Manage the marketing budget and report on spend, leads and cost per lead every month.",
+      "Brief and review the work of content creators, video editors, designers and paid media specialists.",
+      "Work with the sales team on lead quality, follow-up and sales material such as decks and case studies.",
+      "Keep messaging and visual identity consistent for each brand.",
+      "Track competitors and customer feedback, and use what you learn to improve campaigns."
+    ],
+    requirements: [
+      "4+ years of marketing experience, including at least 1 year leading people or projects.",
+      "A record of campaigns you planned and ran, with results you can explain.",
+      "Working knowledge of Meta Ads, Google Ads, SEO, email marketing and Google Analytics 4.",
+      "Strong written and spoken communication in English and Hindi.",
+      "Comfortable managing budgets, deadlines and several brands at once.",
+      "Experience in technology, SaaS, education or agency marketing is a plus."
+    ],
+    offers: [
+      "Ownership of marketing across six different brands.",
+      "An in-house creative and performance media team to work with.",
+      "Free access to IDS live cohorts and SkillGrow courses.",
+      "A learning stipend for courses, books and events."
+    ]
+  },
+  {
+    slug: "digital-marketing-faculty",
+    title: "Digital Marketing Faculty",
+    category: "Education (IDS)",
+    location: "Greater Noida West (HQ) / Hybrid",
+    type: "Full time",
+    whyJoin: "IDS (Institute of Digital Studies) is CyberShield's live-cohort education brand. Our students learn from people who have done the work, and they practise on real campaigns. If you enjoy teaching as much as marketing, you will see your work pay off in every batch.",
+    description: "We are hiring a Digital Marketing Faculty member to teach live classes at IDS, both online and in the classroom. You will take students from the basics to running their own campaigns, keep the course material current, and help them prepare for jobs, internships or freelance work.",
+    responsibilities: [
+      "Teach live online and classroom sessions on SEO, social media, Google Ads, Meta Ads, content, email marketing and analytics.",
+      "Prepare lesson plans, slides, assignments and practical exercises for each module.",
+      "Guide students through live projects and campaign work, and give clear feedback.",
+      "Run doubt-clearing sessions and support students who fall behind.",
+      "Assess assignments and projects, and keep attendance and progress records up to date.",
+      "Update the curriculum as platforms, tools and best practices change.",
+      "Help students with portfolios, certifications and interview preparation."
+    ],
+    requirements: [
+      "2+ years of hands-on digital marketing experience; teaching or training experience is a strong plus.",
+      "Practical skill in SEO, Google Ads, Meta Ads Manager, Google Analytics 4 and Search Console.",
+      "Ability to explain difficult topics simply, in both English and Hindi.",
+      "Confidence in front of a class and on live video.",
+      "Patience, good organisation and real interest in student progress.",
+      "Google Ads, Google Analytics or Meta certifications are a plus."
+    ],
+    offers: [
+      "The chance to shape the digital marketing curriculum at IDS.",
+      "Exposure to real campaigns through our growth media brand, Adlyngo.",
+      "Free access to other IDS live cohorts and SkillGrow courses.",
+      "A learning stipend for courses, books and certifications."
+    ]
+  },
+  {
+    slug: "video-editor",
+    title: "Video Editor",
+    category: "Creative",
+    location: "Greater Noida West (HQ) / Hybrid",
+    type: "Full time",
+    whyJoin: "Video is at the centre of how our brands reach people, from short reels and ads to course lessons and product demos. You will work next to the people who write, shoot and publish, so you can see how your edits perform and keep getting better.",
+    description: "We are looking for a Video Editor to turn raw footage into clear, engaging videos for CyberShield and its sister brands. You will edit reels, ads, YouTube videos, course content and product demos, and manage each project from first cut to final export.",
+    responsibilities: [
+      "Edit short-form videos for Instagram Reels, YouTube Shorts and paid ads.",
+      "Edit long-form videos such as YouTube content, course lessons, interviews and product demos.",
+      "Add captions, motion graphics, transitions, music and sound effects that suit each brand.",
+      "Handle colour correction, audio clean-up and exports in the right format for each platform.",
+      "Work with content creators and marketers on scripts, hooks and pacing.",
+      "Create several versions of ad videos for testing, and revise them based on results.",
+      "Keep footage, project files and final exports organised and backed up."
+    ],
+    requirements: [
+      "1+ years of video editing experience, with a portfolio or showreel.",
+      "Strong skills in Adobe Premiere Pro, Final Cut Pro or DaVinci Resolve.",
+      "Working knowledge of After Effects or similar motion graphics tools.",
+      "A good sense of pacing, storytelling and sound.",
+      "Up-to-date knowledge of short-form video styles and platform formats.",
+      "Ability to manage several edits at once and meet deadlines."
+    ],
+    offers: [
+      "Varied work across technology, education and consumer ad campaigns.",
+      "Direct feedback on how your videos perform.",
+      "Free access to IDS live cohorts and SkillGrow courses.",
+      "A learning stipend for courses and creative skills."
+    ]
+  },
+  {
+    slug: "content-creator",
+    title: "Content Creator",
+    category: "Creative",
+    location: "Greater Noida West (HQ) / Hybrid",
+    type: "Full time",
+    whyJoin: "We have six brands with very different audiences, so no two weeks of content look the same. You will have room to pitch ideas, get on camera and try new formats, with editors and marketers ready to help you publish them.",
+    description: "We are looking for a Content Creator to come up with, write, shoot and present content for our brands. You will create reels, short videos, posts and captions that explain what we do in a simple, interesting way and grow an engaged audience.",
+    responsibilities: [
+      "Come up with content ideas for Instagram, YouTube, LinkedIn and Facebook, and plan them in a weekly calendar.",
+      "Write scripts, hooks, captions and post copy in English, Hindi and Hinglish.",
+      "Shoot and present videos on camera, indoors and on location.",
+      "Work with video editors and designers to finish and publish content on time.",
+      "Follow trends and adapt them in a way that fits each brand.",
+      "Reply to comments and messages, and pass useful enquiries to the right team.",
+      "Review reach, saves, shares and watch time every week, and use them to plan what comes next."
+    ],
+    requirements: [
+      "1+ years of experience creating content for a brand, an agency or your own channel.",
+      "A portfolio or social media profiles that show your work.",
+      "Comfortable and natural on camera.",
+      "Strong writing skills in English and Hindi.",
+      "Able to shoot good-quality video on a phone or camera, with basic editing in CapCut or a similar tool.",
+      "Curious, organised and able to publish consistently."
+    ],
+    offers: [
+      "Creative freedom to pitch and test your own ideas.",
+      "Support from in-house video editors and marketers.",
+      "Free access to IDS live cohorts and SkillGrow courses.",
+      "A learning stipend for courses and creative skills."
+    ]
+  },
+  {
+    slug: "sales-executive",
+    title: "Sales Executive",
+    category: "Sales",
+    location: "Greater Noida West (HQ) / Hybrid",
+    type: "Full time",
+    whyJoin: "You will sell products and services that solve everyday business problems: missed calls, scattered customer data, slow websites and expensive marketing. With several brands under one roof, you can offer each customer something that actually fits.",
+    description: "We are hiring a Sales Executive to find new customers and close deals for CyberShield's services and sister brands. You will speak with business owners and decision makers, understand what they need, present the right solution and see the deal through to a smooth start.",
+    responsibilities: [
+      "Contact new leads by phone, email, WhatsApp and LinkedIn, and follow up on incoming enquiries promptly.",
+      "Understand each customer's needs and recommend the right product or service.",
+      "Give product demos and presentations online and in person.",
+      "Prepare quotations and proposals, negotiate terms and close deals.",
+      "Keep every lead, call and next step up to date in the CRM.",
+      "Meet monthly targets for calls, meetings and revenue.",
+      "Hand new customers over to the delivery team and stay in touch for renewals and referrals."
+    ],
+    requirements: [
+      "1+ years of experience in B2B sales, inside sales or business development.",
+      "Clear, confident communication in English and Hindi.",
+      "Good listening, negotiation and follow-up skills.",
+      "Comfortable working towards monthly targets.",
+      "Experience with a CRM and with Excel or Google Sheets.",
+      "Experience selling software, digital marketing or education is a plus."
+    ],
+    offers: [
+      "A wide range of products and services to sell across six brands.",
+      "Leads and sales material from our in-house marketing team.",
+      "Free access to IDS live cohorts and SkillGrow courses.",
+      "A learning stipend for courses and sales training."
+    ]
+  },
+  {
     slug: "ai-llm-systems-engineer",
     title: "AI & LLM Systems Engineer",
     category: "AI & Machine Learning",

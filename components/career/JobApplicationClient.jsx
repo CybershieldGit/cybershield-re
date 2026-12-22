@@ -383,7 +383,7 @@ export default function JobApplicationClient({ role, allRoles = [] }) {
                 <div className="career-collection-wrap w-full flex-1 flex flex-col">
                   <div className="mb-6">
                     <span className="tag inline-block px-3.5 py-1 text-[12px] font-mono font-bold uppercase tracking-wider rounded-full bg-[#f0f0f0] text-[#000416]">
-                      {role.category || "Open Roles"}
+                      Open Roles
                     </span>
                   </div>
 
