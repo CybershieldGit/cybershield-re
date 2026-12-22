@@ -394,7 +394,9 @@ export default function ContactPage() {
                   Call us
                 </h4>
                 <p className="text-sm text-[#4a4d5a] leading-relaxed">
-                  +91 120 456 7890
+                  <a href="tel:+919315471293" className="hover:text-[#000416] transition-colors">
+                    +91 93154 71293
+                  </a>
                   <br />
                   9:30 AM to 6:30 PM (Mon–Fri)
                 </p>
