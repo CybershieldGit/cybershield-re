@@ -54,40 +54,53 @@ export default function InsightsPage() {
       <section className="py-20 sm:py-24 lg:py-28 bg-surface-light border-y border-border-card">
         <div className="container-anchor space-y-8">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-            {insightsArticles.map((art, idx) => (
-              <TiltCard key={art.id} tiltIntensity={6} glowColor="rgba(197, 222, 185, 0.4)" className={`h-full ${idx === 0 ? "md:col-span-2" : ""}`}>
-                <div
-                  className={`card-linen p-6 sm:p-8 flex flex-col justify-between group h-full bg-surface-light ${
-                    idx === 0 ? "bg-[#f4efe4]/80 border-sage-stroke/40" : ""
-                  }`}
-                >
-                  <div className="space-y-3">
-                    <div className="flex items-center justify-between text-xs text-text-muted">
-                      <span className="mono-badge bg-surface-warm text-forest border-border-subtle text-[10px]">
-                        {art.category}
-                      </span>
-                      <span className="font-mono">{art.date} · {art.readTime}</span>
+            {insightsArticles.map((art, idx) => {
+              const slugMap = {
+                "01": "building-high-conversion-headless-e-commerce",
+                "02": "engineering-patient-trust-digital-health",
+                "03": "zero-friction-checkout-micro-latencies",
+                "04": "beyond-the-template-custom-web-applications",
+                "05": "editorial-typography-visual-hierarchy",
+              };
+              const slug = slugMap[art.id] || "building-high-conversion-headless-e-commerce";
+
+              return (
+                <TiltCard key={art.id} tiltIntensity={6} glowColor="rgba(197, 222, 185, 0.4)" className={`h-full ${idx === 0 ? "md:col-span-2" : ""}`}>
+                  <Link href={`/blog/${slug}`} className="block h-full group">
+                    <div
+                      className={`card-linen p-6 sm:p-8 flex flex-col justify-between group h-full bg-surface-light ${
+                        idx === 0 ? "bg-[#f4efe4]/80 border-sage-stroke/40" : ""
+                      }`}
+                    >
+                      <div className="space-y-3">
+                        <div className="flex items-center justify-between text-xs text-text-muted">
+                          <span className="mono-badge bg-surface-warm text-forest border-border-subtle text-[10px]">
+                            {art.category}
+                          </span>
+                          <span className="font-mono">{art.date} · {art.readTime}</span>
+                        </div>
+
+                        <h2 className="font-display font-bold text-xl sm:text-2xl text-forest group-hover:text-forest-hover transition-colors">
+                          {art.title}
+                        </h2>
+
+                        <p className="text-xs sm:text-sm text-text-body leading-relaxed">
+                          {art.summary}
+                        </p>
+                      </div>
+
+                      <div className="pt-6 mt-4 border-t border-border-subtle/40 flex items-center justify-between">
+                        <span className="text-xs font-semibold uppercase tracking-wider text-forest group-hover:underline flex items-center gap-1">
+                          <span>Read essay</span>
+                          <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+                        </span>
+                        <span className="font-mono text-[10px] text-text-muted">STUDIO NOTE</span>
+                      </div>
                     </div>
-
-                    <h2 className="font-display font-bold text-xl sm:text-2xl text-forest group-hover:text-forest-hover transition-colors">
-                      {art.title}
-                    </h2>
-
-                    <p className="text-xs sm:text-sm text-text-body leading-relaxed">
-                      {art.summary}
-                    </p>
-                  </div>
-
-                  <div className="pt-6 mt-4 border-t border-border-subtle/40 flex items-center justify-between">
-                    <span className="text-xs font-semibold uppercase tracking-wider text-forest group-hover:underline flex items-center gap-1">
-                      <span>Read essay</span>
-                      <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
-                    </span>
-                    <span className="font-mono text-[10px] text-text-muted">STUDIO NOTE</span>
-                  </div>
-                </div>
-              </TiltCard>
-            ))}
+                  </Link>
+                </TiltCard>
+              );
+            })}
           </div>
         </div>
       </section>

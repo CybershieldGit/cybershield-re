@@ -28,18 +28,7 @@ const SISTER_BRANDS = [
     accent: "#FF4500",
     glowColor: "rgba(255, 69, 0, 0.25)",
     artImage: "/images/brands/adlyngo-art.jpg",
-    renderLogo: (isActive) => (
-      <svg viewBox="0 0 36 36" className="w-7 h-7 shrink-0 transition-transform duration-300" fill="none">
-        <path d="M18 4L32 30H23L18 20L13 30H4L18 4Z" fill="url(#plat-adlyngo-grad)" />
-        <path d="M18 20L22.5 29H13.5L18 20Z" fill="#FF8A65" />
-        <defs>
-          <linearGradient id="plat-adlyngo-grad" x1="4" y1="4" x2="32" y2="30" gradientUnits="userSpaceOnUse">
-            <stop stopColor="#FF3B30" />
-            <stop offset="1" stopColor="#FF6B00" />
-          </linearGradient>
-        </defs>
-      </svg>
-    ),
+    logo: { src: "/images/brands/logos/adlyngo.svg", width: 3241, height: 638, displayWidth: 142 },
   },
   {
     id: "phonotell",
@@ -60,18 +49,7 @@ const SISTER_BRANDS = [
     accent: "#6366F1",
     glowColor: "rgba(99, 102, 241, 0.25)",
     artImage: "/images/brands/phonotell-art.jpg",
-    renderLogo: (isActive) => (
-      <svg viewBox="0 0 36 36" className="w-7 h-7 shrink-0 transition-transform duration-300" fill="none">
-        <rect x="5" y="6" width="9" height="24" rx="4.5" fill="#3B82F6" />
-        <path d="M14 6H23C27.5 6 31 9.5 31 14C31 18.5 27.5 22 23 22H14V6Z" fill="url(#plat-phonotell-grad)" />
-        <defs>
-          <linearGradient id="plat-phonotell-grad" x1="14" y1="6" x2="31" y2="22" gradientUnits="userSpaceOnUse">
-            <stop stopColor="#3B82F6" />
-            <stop offset="1" stopColor="#7C3AED" />
-          </linearGradient>
-        </defs>
-      </svg>
-    ),
+    logo: { src: "/images/brands/logos/phonotell.svg", width: 3538, height: 691, displayWidth: 146 },
   },
   {
     id: "converro",
@@ -92,20 +70,7 @@ const SISTER_BRANDS = [
     accent: "#10B981",
     glowColor: "rgba(16, 185, 129, 0.25)",
     artImage: "/images/brands/converro-art.jpg",
-    renderLogo: (isActive) => (
-      <svg viewBox="0 0 36 36" className="w-7 h-7 shrink-0 transition-transform duration-300" fill="none">
-        <path
-          d="M26 12C23 8.5 18 8.5 14.5 11.5C10 15 9.5 22 13.5 26.5C17.5 30.5 24 30.5 27.5 26.5L30.5 29.5C25 35 16 35 10 29.5C4 23.5 4.5 13.5 11 8.5C16.5 4 25 4 30 9.5L26 12Z"
-          fill="url(#plat-converro-grad)"
-        />
-        <defs>
-          <linearGradient id="plat-converro-grad" x1="6" y1="6" x2="30" y2="30" gradientUnits="userSpaceOnUse">
-            <stop stopColor="#00E699" />
-            <stop offset="1" stopColor="#059669" />
-          </linearGradient>
-        </defs>
-      </svg>
-    ),
+    logo: { src: "/images/brands/logos/converro.svg", width: 6201, height: 821, displayWidth: 168 },
   },
   {
     id: "ids",
@@ -127,13 +92,7 @@ const SISTER_BRANDS = [
     accent: "#FF3B30",
     glowColor: "rgba(255, 59, 48, 0.25)",
     artImage: "/images/brands/ids-art.jpg",
-    renderLogo: (isActive) => (
-      <div className="font-display font-black text-xl tracking-tight leading-none flex items-center shrink-0">
-        <span className="text-[#000416]">i</span>
-        <span className="text-[#000416]">D</span>
-        <span className="text-[#FF3B30]">S</span>
-      </div>
-    ),
+    logo: { src: "/images/brands/logos/ids.svg", width: 3972, height: 664, displayWidth: 160 },
   },
   {
     id: "senderbot",
@@ -154,8 +113,8 @@ const SISTER_BRANDS = [
     accent: "#25D366",
     glowColor: "rgba(37, 211, 102, 0.25)",
     artImage: "/images/brands/senderbot-art.jpg",
-    renderLogo: (isActive) => (
-      <svg viewBox="0 0 36 36" className="w-7 h-7 shrink-0 transition-transform duration-300" fill="none">
+    renderIcon: () => (
+      <svg viewBox="4 4 28 37" className="w-5 h-5 sm:w-7 sm:h-7 shrink-0 transition-transform duration-300" fill="none">
         <path
           d="M26 8H15C11 8 8 11 8 15C8 19 11 21 15 22L21 23.5C25 24.5 28 26.5 28 30.5C28 34.5 25 37 21 37H10"
           stroke="url(#plat-senderbot-grad)"
@@ -191,16 +150,35 @@ const SISTER_BRANDS = [
     accent: "#FF7A00",
     glowColor: "rgba(255, 122, 0, 0.25)",
     artImage: "/images/brands/skillgrow-art.jpg",
-    renderLogo: (isActive) => (
-      <svg viewBox="0 0 36 36" className="w-7 h-7 shrink-0 transition-transform duration-300" fill="none">
-        <rect x="5" y="16" width="5" height="15" rx="2.5" fill="#FF7A00" />
-        <rect x="12.5" y="11.5" width="5" height="19.5" rx="2.5" fill="#FF5252" />
-        <rect x="20" y="7" width="5" height="24" rx="2.5" fill="#FF4081" />
-        <rect x="27.5" y="3.5" width="5" height="27.5" rx="2.5" fill="#E040FB" />
-      </svg>
-    ),
+    logo: { src: "/images/brands/logos/skillgrow.svg", width: 3108, height: 440, displayWidth: 164 },
   },
 ];
+
+// Full brand wordmark; brands without a logo file fall back to icon + name
+function BrandLogo({ brand }) {
+  if (brand.logo) {
+    const { src, width, height, displayWidth } = brand.logo;
+    return (
+      <img
+        src={src}
+        alt={brand.name}
+        width={width}
+        height={height}
+        className="block h-auto max-w-full"
+        style={{ width: displayWidth }}
+      />
+    );
+  }
+
+  return (
+    <span className="flex items-center gap-1.5 min-w-0">
+      {brand.renderIcon()}
+      <span className="text-sm sm:text-[22px] font-semibold tracking-tight leading-none text-[#000416]">
+        {brand.name}
+      </span>
+    </span>
+  );
+}
 
 export default function NeurexPlatformSection() {
   const { openConsultation } = useModal();
@@ -309,7 +287,7 @@ export default function NeurexPlatformSection() {
                   onClick={() => handleBrandEnter(brand.id)}
                   tabIndex={0}
                   onFocus={() => handleBrandEnter(brand.id)}
-                  className={`group relative flex flex-col p-3.5 sm:p-5 lg:p-6 rounded-2xl transition-all duration-300 cursor-pointer border text-left outline-none ${
+                  className={`group relative flex flex-col justify-between lg:min-h-[198px] p-3.5 sm:p-5 lg:p-6 rounded-2xl transition-all duration-300 cursor-pointer border text-left outline-none ${
                     isActive
                       ? "bg-[#fafafc] border-[#000416] shadow-md shadow-black/[0.04] scale-[1.01]"
                       : "bg-white border-[#f0f0f2] hover:border-[#d9d9df] hover:bg-[#fbfbfd]"
@@ -326,17 +304,10 @@ export default function NeurexPlatformSection() {
                   )}
 
                   <div className="flex items-center justify-between gap-2 mb-2 sm:mb-3">
-                    {/* Icon container */}
-                    <div
-                      className={`w-11 h-11 sm:w-13 sm:h-13 rounded-xl sm:rounded-2xl flex items-center justify-center shrink-0 transition-all duration-300 ${
-                        isActive
-                          ? "bg-white shadow-md border"
-                          : "bg-[#f7f7f8] group-hover:bg-white group-hover:shadow-sm"
-                      }`}
-                      style={{ borderColor: isActive ? `${brand.accent}40` : "transparent" }}
-                    >
-                      {brand.renderLogo(isActive)}
-                    </div>
+                    {/* Brand logo */}
+                    <h3 className="h-11 sm:h-13 flex-1 min-w-0 flex items-center">
+                      <BrandLogo brand={brand} />
+                    </h3>
 
                     {/* Brand index & pillar badge */}
                     <div className="flex items-center gap-1">
@@ -351,20 +322,11 @@ export default function NeurexPlatformSection() {
                     </div>
                   </div>
 
-                  {/* Brand Name & Short Description */}
+                  {/* Pillar & Short Description */}
                   <div className="flex flex-col gap-1">
-                    <div className="flex flex-col xs:flex-row xs:items-baseline gap-0.5 xs:gap-2">
-                      <h3
-                        className={`text-base sm:text-lg lg:text-[26px] font-medium tracking-tight leading-tight transition-colors duration-200 ${
-                          isActive ? "text-[#000416] font-semibold" : "text-[#1d202d] group-hover:text-[#000416]"
-                        }`}
-                      >
-                        {brand.name}
-                      </h3>
-                      <span className="text-[10px] sm:text-[11px] text-[#717482] font-medium tracking-wide truncate max-w-[120px]">
-                        {brand.pillar}
-                      </span>
-                    </div>
+                    <span className="text-[10px] sm:text-[11px] text-[#717482] font-medium tracking-wide truncate">
+                      {brand.pillar}
+                    </span>
                     <p className="text-xs sm:text-[13px] text-[#5b5e6d] font-normal leading-relaxed line-clamp-2">
                       {brand.tagline}
                     </p>
@@ -379,7 +341,7 @@ export default function NeurexPlatformSection() {
             <div 
               onMouseEnter={handleCenterEnter}
               onMouseLeave={handleCenterLeave}
-              className="w-full h-[420px] sm:h-[500px] lg:h-[640px] rounded-[24px] sm:rounded-[36px] overflow-hidden shadow-2xl relative bg-[#000416] border border-black/10"
+              className="w-full h-[460px] sm:h-[500px] lg:h-[640px] rounded-[24px] sm:rounded-[36px] overflow-hidden shadow-2xl relative bg-[#000416] border border-black/10"
             >
               <AnimatePresence mode="wait">
                 <motion.div
@@ -442,21 +404,16 @@ export default function NeurexPlatformSection() {
                       {/* Card Bottom: Rich Brand Showcase Content */}
                       <div className="flex flex-col gap-3 sm:gap-4 relative z-10 mt-auto">
                         {/* Brand Title & Logo Row */}
-                        <div className="flex items-center gap-3.5">
-                          <div
-                            className="w-12 h-12 rounded-xl bg-white flex items-center justify-center p-2 shadow-lg shrink-0 border"
+                        <div className="flex flex-col items-start gap-1.5 sm:gap-2.5">
+                          <h3
+                            className="h-10 sm:h-12 px-4 rounded-xl bg-white flex items-center shadow-lg border"
                             style={{ borderColor: activeBrand.accent }}
                           >
-                            {activeBrand.renderLogo(true)}
-                          </div>
-                          <div className="flex flex-col">
-                            <h3 className="text-2xl sm:text-[26px] font-bold text-white tracking-tight leading-none">
-                              {activeBrand.name}
-                            </h3>
-                            <p className="text-xs sm:text-sm text-white/80 font-medium mt-1">
-                              {activeBrand.pillar}
-                            </p>
-                          </div>
+                            <BrandLogo brand={activeBrand} />
+                          </h3>
+                          <p className="text-xs sm:text-sm text-white/80 font-medium">
+                            {activeBrand.pillar}
+                          </p>
                         </div>
 
                         {/* Value Proposition Description */}
@@ -686,7 +643,7 @@ export default function NeurexPlatformSection() {
                   onClick={() => handleBrandEnter(brand.id)}
                   tabIndex={0}
                   onFocus={() => handleBrandEnter(brand.id)}
-                  className={`group relative flex flex-col p-3.5 sm:p-5 lg:p-6 rounded-2xl transition-all duration-300 cursor-pointer border text-left outline-none ${
+                  className={`group relative flex flex-col justify-between lg:min-h-[198px] p-3.5 sm:p-5 lg:p-6 rounded-2xl transition-all duration-300 cursor-pointer border text-left outline-none ${
                     isActive
                       ? "bg-[#fafafc] border-[#000416] shadow-md shadow-black/[0.04] scale-[1.01]"
                       : "bg-white border-[#f0f0f2] hover:border-[#d9d9df] hover:bg-[#fbfbfd]"
@@ -703,17 +660,10 @@ export default function NeurexPlatformSection() {
                   )}
 
                   <div className="flex items-center justify-between gap-2 mb-2 sm:mb-3">
-                    {/* Icon container */}
-                    <div
-                      className={`w-11 h-11 sm:w-13 sm:h-13 rounded-xl sm:rounded-2xl flex items-center justify-center shrink-0 transition-all duration-300 ${
-                        isActive
-                          ? "bg-white shadow-md border"
-                          : "bg-[#f7f7f8] group-hover:bg-white group-hover:shadow-sm"
-                      }`}
-                      style={{ borderColor: isActive ? `${brand.accent}40` : "transparent" }}
-                    >
-                      {brand.renderLogo(isActive)}
-                    </div>
+                    {/* Brand logo */}
+                    <h3 className="h-11 sm:h-13 flex-1 min-w-0 flex items-center">
+                      <BrandLogo brand={brand} />
+                    </h3>
 
                     {/* Brand index & pillar badge */}
                     <div className="flex items-center gap-1">
@@ -728,20 +678,11 @@ export default function NeurexPlatformSection() {
                     </div>
                   </div>
 
-                  {/* Brand Name & Short Description */}
+                  {/* Pillar & Short Description */}
                   <div className="flex flex-col gap-1">
-                    <div className="flex flex-col xs:flex-row xs:items-baseline gap-0.5 xs:gap-2">
-                      <h3
-                        className={`text-base sm:text-lg lg:text-[26px] font-medium tracking-tight leading-tight transition-colors duration-200 ${
-                          isActive ? "text-[#000416] font-semibold" : "text-[#1d202d] group-hover:text-[#000416]"
-                        }`}
-                      >
-                        {brand.name}
-                      </h3>
-                      <span className="text-[10px] sm:text-[11px] text-[#717482] font-medium tracking-wide truncate max-w-[120px]">
-                        {brand.pillar}
-                      </span>
-                    </div>
+                    <span className="text-[10px] sm:text-[11px] text-[#717482] font-medium tracking-wide truncate">
+                      {brand.pillar}
+                    </span>
                     <p className="text-xs sm:text-[13px] text-[#5b5e6d] font-normal leading-relaxed line-clamp-2">
                       {brand.tagline}
                     </p>

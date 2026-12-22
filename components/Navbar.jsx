@@ -30,9 +30,14 @@ export default function Navbar() {
   const getLinkClass = (href) => {
     const isBlogActive =
       (href === "/work" || href === "/case-studies" || href === "/blog") &&
-      (pathname === "/work" || pathname === "/case-studies" || pathname === "/blog" || pathname === "/blogs");
+      (pathname?.startsWith("/work") ||
+        pathname?.startsWith("/case-studies") ||
+        pathname?.startsWith("/blog") ||
+        pathname?.startsWith("/blogs") ||
+        pathname?.startsWith("/insights"));
     const isCareerActive =
-      (href === "/career" || href === "/careers") && (pathname === "/career" || pathname === "/careers");
+      (href === "/career" || href === "/careers") &&
+      (pathname?.startsWith("/career") || pathname?.startsWith("/careers"));
     const isActive = pathname === href || isBlogActive || isCareerActive;
     if (isLightNav) {
       return isActive

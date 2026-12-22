@@ -85,6 +85,8 @@ function ArrowUpRightIcon() {
   );
 }
 
+const SHOW_TEAM_SECTION = false;
+
 export default function AboutPage() {
   const { openConsultation } = useModal();
   const [openFaq, setOpenFaq] = useState(null);
@@ -441,7 +443,8 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 5. MEET THE MINDS TEAM GRID */}
+      {/* 5. MEET THE MINDS TEAM GRID (hidden: set SHOW_TEAM_SECTION to true to restore) */}
+      {SHOW_TEAM_SECTION && (
       <section className="w-full py-20 sm:py-24 lg:py-28 border-t border-[#ebebeb]">
         <div className="container-01">
           <div className="flex flex-col gap-12 sm:gap-16">
@@ -510,6 +513,7 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+      )}
 
       {/* 6. GLOBAL REACH CONTACT SECTION */}
       <section className="w-full py-20 sm:py-24 lg:py-28 border-t border-[#ebebeb] bg-[#f7f7f8]">
@@ -544,10 +548,9 @@ export default function AboutPage() {
               {/* Social Channels Link Strip */}
               <div className="flex flex-wrap items-center gap-3">
                 {[
-                  { name: "Facebook", href: "https://www.facebook.com/" },
-                  { name: "Twitter / X", href: "https://x.com/" },
-                  { name: "Linkedin", href: "https://www.linkedin.com/" },
-                  { name: "Instagram", href: "https://www.instagram.com/" },
+                  { name: "Facebook", href: "https://www.facebook.com/profile.php?id=100077832617824" },
+                  { name: "Linkedin", href: "https://www.linkedin.com/company/cybershield-technologies-pvt-ltd/" },
+                  { name: "Instagram", href: "https://www.instagram.com/official.cybershield/" },
                 ].map((item, idx) => (
                   <a
                     key={idx}

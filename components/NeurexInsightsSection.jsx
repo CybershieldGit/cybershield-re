@@ -19,7 +19,8 @@ export default function NeurexInsightsSection() {
       readTime: "10 min read",
       img: "/images/hero-neurex/insights-purple-brain.png",
       imgAlt: "3D illuminated digital brain representing AI vendor strategy",
-      link: "/insights",
+      link: "/blog/the-hidden-costs-of-not-having-a-vendor-management-strategy",
+      slug: "the-hidden-costs-of-not-having-a-vendor-management-strategy",
     },
     {
       tags: ["CORPORATE", "ANALYTICS"],
@@ -31,7 +32,8 @@ export default function NeurexInsightsSection() {
       readTime: "8 min read",
       img: "/images/hero-neurex/insights-second-art.webp",
       imgAlt: "Digital fintech workflows and core banking systems",
-      link: "/insights",
+      link: "/blog/streamlining-financial-infrastructure-next-gen-core-banking",
+      slug: "streamlining-financial-infrastructure-next-gen-core-banking",
     },
   ];
 
@@ -76,15 +78,18 @@ export default function NeurexInsightsSection() {
               className="w-full rounded-[24px] sm:rounded-[36px] bg-[#f7f7f8] overflow-hidden p-5 sm:p-8 lg:p-0 flex flex-col lg:flex-row items-center justify-between gap-6 sm:gap-8 lg:gap-12"
             >
               {/* Left Image Box: rounded media container */}
-              <div className="w-full lg:w-[540px] h-[240px] sm:h-[380px] lg:h-[540px] rounded-[20px] sm:rounded-[32px] lg:rounded-l-[36px] lg:rounded-r-none overflow-hidden relative shrink-0 bg-[#e8ebf5]">
+              <Link
+                href={`/blog/${currentArticle.slug}`}
+                className="w-full lg:w-[540px] h-[240px] sm:h-[380px] lg:h-[540px] rounded-[20px] sm:rounded-[32px] lg:rounded-l-[36px] lg:rounded-r-none overflow-hidden relative shrink-0 bg-[#e8ebf5] block group"
+              >
                 <Image
                   src={currentArticle.img}
                   alt={currentArticle.imgAlt}
                   fill
-                  className="object-cover object-center transition-transform duration-500 hover:scale-105"
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
                   priority
                 />
-              </div>
+              </Link>
 
               {/* Right Content Box: Category Tags, Headline, Description, Author and Read Time */}
               <div className="w-full flex-1 flex flex-col justify-between py-2 sm:py-4 lg:py-14 lg:pr-14 lg:pl-4 min-h-0 sm:min-h-[440px] lg:min-h-[500px]">
@@ -103,15 +108,30 @@ export default function NeurexInsightsSection() {
                     ))}
                   </div>
 
-                  {/* Article Title */}
-                  <h3 className="text-xl sm:text-3xl lg:text-[34px] font-medium leading-[1.22] tracking-[-0.4px] text-[#000416]">
-                    {currentArticle.title}
-                  </h3>
+                  {/* Article Title - Clickable */}
+                  <Link href={`/blog/${currentArticle.slug}`} className="block group">
+                    <h3 className="text-xl sm:text-3xl lg:text-[34px] font-medium leading-[1.22] tracking-[-0.4px] text-[#000416] group-hover:text-[#4538ff] transition-colors">
+                      {currentArticle.title}
+                    </h3>
+                  </Link>
 
                   {/* Description */}
                   <p className="text-sm sm:text-base text-[#4a4d5a] font-normal leading-relaxed">
                     {currentArticle.description}
                   </p>
+
+                  <div>
+                    <Link
+                      href={`/blog/${currentArticle.slug}`}
+                      className="inline-flex items-center gap-2 text-sm font-semibold text-[#4538ff] hover:underline"
+                    >
+                      <span>Read Full Insight</span>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </Link>
+                  </div>
                 </div>
 
                 {/* Bottom Half: Author Info & Reading Time */}
